@@ -1,1 +1,1 @@
-Resource links here
+[Angular styleguide](https://github.com/johnpapa/angular-styleguide)
