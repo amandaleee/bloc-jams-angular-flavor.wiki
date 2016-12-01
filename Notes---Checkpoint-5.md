@@ -13,7 +13,7 @@ Use controllers for:
 
 In the controller - there's a .module() method similar to module method in app.js, but doesn't need a second argument [which in app.js is the array of dependencies - this has already been set]. 
 
-[https://docs.angularjs.org/guide/expression#angular-expressions-vs-javascript-expressions](Angular Expressions info)
+[Angular Expressions info](https://docs.angularjs.org/guide/expression#angular-expressions-vs-javascript-expressions)
 
-[https://docs.angularjs.org/api/ng/function](Angular global function component reference)
+[Angular global function component reference](https://docs.angularjs.org/api/ng/function)
 
