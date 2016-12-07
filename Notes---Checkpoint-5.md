@@ -17,3 +17,7 @@ In the controller - there's a .module() method similar to module method in app.j
 
 [Angular global function component reference](https://docs.angularjs.org/api/ng/function)
 
+
+In the assignment, where I used ng-repeat for the songs in the album page, I originally wrote: 
+ {{ album.albumData.songs[{{$index}}].title }}
+This is probably okay but overly verbose. By using ng-repeat="song in album.albumData.songs", the scope object repeated is the song. So song.title is best. 
